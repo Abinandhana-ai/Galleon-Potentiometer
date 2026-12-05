@@ -2760,6 +2760,10 @@ window.addEventListener("keydown", (e) => {
 
         return;
     }
+    if (key === "p" && screen === "game") {
+    togglePause();
+    return;
+}
 
     if (
         screen === "howto" ||
