@@ -2729,13 +2729,15 @@ function handleClick() {
 window.addEventListener("keydown", (e) => {
     const key = e.key.toLowerCase();
 
-    if (
-        key === "arrowleft" ||
-        key === "arrowright" ||
-        key === " "
-    ) {
-        e.preventDefault();
-    }
+   if (
+    key === "arrowleft" ||
+    key === "arrowright" ||
+    key === "arrowup" ||
+    key === "arrowdown" ||
+    key === " "
+) {
+    e.preventDefault();
+}
 
     if (soundOn) startAmbientSound();
 
