@@ -61,7 +61,8 @@ let eventMessage = "";
 let eventBonus = 0;
 
 let pausedFrom = "game";
-
+let transitionAlpha = 0;
+let previousDrawScreen = screen;
 let missionStartTime = 0;
 let alignmentTime = 0;
 let perfectTime = 0;
@@ -2836,7 +2837,7 @@ function update(dt) {
 
     updateBackground(dt);
     updateAmbientSound(dt);
-
+    transitionAlpha = Math.max(0, transitionAlpha - dt * 2.8);
     if (screen === "game") {
         updateGame(dt);
         updateFloatingTexts(dt);
